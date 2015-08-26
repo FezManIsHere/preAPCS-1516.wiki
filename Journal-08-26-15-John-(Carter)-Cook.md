@@ -1,4 +1,5 @@
 Welcome to the preAPCS-1516 wiki!
+
 1) What is Computer Science?
 Computer Science is learning about how computers and software works/functions and is made. It is also about learning the skills that you need to be able to replicate these programs and pieces of software.
 
