@@ -1,0 +1,1 @@
+What algorithmic art might you make? I might try to make a cool fractal, or possibly just some kind of abstract art that I learn about and find to be cool.
